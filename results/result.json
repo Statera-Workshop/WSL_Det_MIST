@@ -1,0 +1,17 @@
+{
+ "name": "wsod_mist",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mAP50 above objectness alone",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.0035,
+ "chance": 0.0002,
+ "first10_loss": 1.0113,
+ "last10_loss": 0.39497,
+ "gpu_h": 0.342,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 11:18",
+ "notes": "MIST (Ren et al. 2020): multiple pseudo boxes per class (top 15 % of proposals, NMS 0.2) for the refinement streams + a box-regression branch trained on them (applied at inference). Workshop: no Concrete DropBlock; CorLoc (val, present classes) 0.040; 5011 train frames with image-level labels, 6000 steps; seed 777"
+}
